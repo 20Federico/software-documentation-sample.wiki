@@ -28,6 +28,7 @@ Take a look at span elements and miscellaneous help tabs
 Markdown has two types of links: inline and reference.   
 - inline -> [GitHub](https://github.com/)   
 - reference -> [[Example Page|Example]]   
+If you want to create a link that displays the actual URL, markdown allows you to quickly wrap the URL in < and > to do so. For example, the link [https://github.com/](javascript:void(0);) is easily produced by writing <https://github.com/>.
 
 ## Web Image:   
 ![My Unicorn](https://github.com/unicorn.png).  
