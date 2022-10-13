@@ -27,4 +27,7 @@ Take a look at span elements and miscellaneous help tabs
 ## Links
 Markdown has two types of links: inline and reference.   
 - inline -> [GitHub](https://github.com/)   
-- reference -> [[Example Page|Example]]
+- reference -> [[Example Page|Example]]   
+
+## Web Image:   
+![default user](https://www.google.com/url?sa=i&url=https%3A%2F%2Fm.calciomercato.com%2Fnews%2Fwhatsapp-ecco-perche-molti-utenti-stanno-togliendo-l-immagine-de-77845&psig=AOvVaw19_v1cpxBLl5ZQqJRcvNNA&ust=1665774254468000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKimgujy3foCFQAAAAAdAAAAABAE)
