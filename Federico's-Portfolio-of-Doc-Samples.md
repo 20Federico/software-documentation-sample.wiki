@@ -30,6 +30,14 @@ Markdown has two types of links: inline and reference.
 - If you want to create a link that displays the actual URL, markdown allows you to quickly wrap the URL in < and > to do so. For example: <https://github.com/>.
 
 ## Web Image:   
+To use an image in the wiki you need to:
+1. Go to code section in your project
+2. Upload and commit the image
+3. Copy the url to the image
+4. Go to wiki
+5. edit the page
+6. insert the url reference to the image   
+
 ![default user ](https://github.com/20Federico/software-documentation-sample/blob/main/default_user.png)
 
 ***
