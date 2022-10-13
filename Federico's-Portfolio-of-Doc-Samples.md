@@ -1,4 +1,3 @@
-Take a look at span elements and miscellaneous help tabs
 # Heading-1
 ## Heading-2
 ### Heading-3
@@ -32,3 +31,6 @@ Markdown has two types of links: inline and reference.
 
 ## Web Image:   
 ![My Unicorn](https://github.com/unicorn.png).  
+
+***
+If you want to use a special Markdown character in your document (such as displaying literal asterisks), you can escape the character with the backslash (\). Markdown will ignore the character directly after a backslash. -> \*
