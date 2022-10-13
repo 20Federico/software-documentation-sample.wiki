@@ -25,5 +25,6 @@ Take a look at span elements and miscellaneous help tabs
 ***
 
 ## Links
-Markdown has two types of links: inline and reference. 
-inline -> [GitHub](https://github.com/)
+Markdown has two types of links: inline and reference.   
+- inline -> [GitHub](https://github.com/)   
+- reference -> [[my internal link|internal-ref]]
