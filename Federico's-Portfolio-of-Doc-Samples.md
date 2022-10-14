@@ -26,7 +26,7 @@
 ## Links
 Markdown has two types of links: inline and reference.   
 - inline -> [GitHub](https://github.com/)   
-- reference -> [[Example Page|Example]]   
+- reference -> [[Home|Home]]   
 - If you want to create a link that displays the actual URL, markdown allows you to quickly wrap the URL in < and > to do so. For example: <https://github.com/>.
 
 ## Web Image:   
