@@ -8,6 +8,7 @@ When a document is long it's difficult to find informations. To create a link to
 4. [Links](#Links)
 5. [Images](#Images)
 6. [Escaping](#Escaping)
+7. [Youtube Videos](#Youtube-Videos)
 
 ## Headings
 # Heading-1
@@ -64,7 +65,7 @@ If you want to use a special Markdown character in your document (such as displa
 ***
 ## Youtube Videos
 <div align="left">
-  <a href="https://www.youtube.com/watch?v=ZG-HrgOeEXA&ab">
-    <img src="https://www.youtube.com/watch?v=ZG-HrgOeEXA&ab/0.jpg" style="width:100%;">
+  <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+    <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
   </a>
 </div>
