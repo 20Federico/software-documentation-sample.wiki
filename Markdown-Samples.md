@@ -5,7 +5,7 @@ When a document is long it's difficult to find informations. To create a link to
 1. [Headings](#Heading-1)
 2. [Text Emphasis](#Text-Emphasis)
 3. [Tables](#Tables)
-4. [Links](Links)
+4. [Links](#Links)
 5. [Images](#Images)
 6. [Escaping](#Escaping)
 
