@@ -60,3 +60,11 @@ To use an image in the wiki you need to:
 ## Escaping
 
 If you want to use a special Markdown character in your document (such as displaying literal asterisks), you can escape the character with the backslash (\). Markdown will ignore the character directly after a backslash. -> \*
+
+***
+## Youtube Videos
+<div align="left">
+  <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+    <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+  </a>
+</div>
