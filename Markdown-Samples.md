@@ -64,7 +64,7 @@ If you want to use a special Markdown character in your document (such as displa
 ***
 ## Youtube Videos
 <div align="left">
-  <a href="https://www.youtube.com/watch?v=ZG-HrgOeEXA&ab_channel=LaFisicaCheCiPiace">
-    <img src="https://www.youtube.com/watch?v=ZG-HrgOeEXA&ab_channel=LaFisicaCheCiPiace/0.jpg" style="width:100%;">
+  <a href="https://www.youtube.com/watch?v=ZG-HrgOeEXA&ab">
+    <img src="https://www.youtube.com/watch?v=ZG-HrgOeEXA&ab/0.jpg" style="width:100%;">
   </a>
 </div>
