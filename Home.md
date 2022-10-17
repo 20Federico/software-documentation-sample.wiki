@@ -3,4 +3,4 @@ In This wiki you'll find examples of technical documentations, markdown language
 
 ## Table of contents:
 
-- [Markdown Samples](Markdown Samples)
+- [[Markdown Samples|Markdown Samples]]
