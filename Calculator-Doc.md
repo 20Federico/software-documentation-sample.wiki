@@ -7,5 +7,5 @@ Explain:
 ---
 The calculator app is used to perform mathematical calculations.   
 Let's say, for example, that you need to buy a cup of coffee for 1$ and a sandwich for 2$, but you don't know what's the total.   
-Open your calculator app and digit 1+2, then press = and you'll get the result.
+Open your calculator app and digit 1+2, then press = and you'll get the result.   
 If you make a mistake, press C to delete the last entry, or AC for all entries.
