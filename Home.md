@@ -5,4 +5,4 @@ In This wiki you'll find examples of technical documentations, markdown language
 
 - [[Markdown Samples|Markdown Samples]]
 - [[Calculator Doc|Calculator Doc]]
-- [[Calculator Doc|Calculator Doc]]
+- [[Wiki Markup Instructor's Sample Code|Wiki Markup Instructor's Sample Code]]
